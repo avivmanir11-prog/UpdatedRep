@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Heebo', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+    --navy-primary: #173956;
+    --navy-deep: #0F273D;
+    --teal-accent: #0D9488;
+    --teal-dark: #0F766E;
+    --surface-canvas: #F8FAFC;
+    --surface-card: #FFFFFF;
+    --surface-pale-teal: #F0FAF8;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    direction: rtl;
+    font-size: 16px;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.55;
+    background-color: var(--surface-canvas);
+    color: #102436;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid #0D9488;
+    outline-offset: 2px;
+  }
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for operational queues and chat */
+.ops-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.ops-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ops-scroll::-webkit-scrollbar-thumb {
+  background: rgba(23, 57, 86, 0.16);
+  border-radius: 9999px;
+}
+
+.ops-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(23, 57, 86, 0.28);
+}
+
+/* Quiet cool-grey chat surface without visual pattern clutter */
+.chat-canvas-bg {
+  background-color: #F8FAFC;
+}

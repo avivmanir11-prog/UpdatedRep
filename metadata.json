@@ -1,0 +1,8 @@
+{
+  "name": "Smart Property Management",
+  "description": "Academic maintenance triage demo in Hebrew RTL with AI-assisted routing across Tenant, Intake Coordinator, and Exception Manager views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
