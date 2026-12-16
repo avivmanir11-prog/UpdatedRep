@@ -66,6 +66,9 @@ export function TopBar({
               <span className="shrink-0 rounded bg-slate-100 px-1.5 py-0.5 text-[11px] font-medium text-slate-600">
                 הדמיה · נתונים לדוגמה
               </span>
+              <span className="shrink-0 whitespace-nowrap rounded border border-emerald-200 bg-emerald-50 px-1.5 py-0.5 text-[11px] font-semibold text-emerald-800" dir="ltr">
+                M2 · v1.1
+              </span>
             </div>
           </div>
 
